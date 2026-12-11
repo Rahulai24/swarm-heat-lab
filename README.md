@@ -1,5 +1,7 @@
 # Swarm & Heat — Optimization Observatory
 
+[Open the public simulation](https://swarm-heat-lab.vercel.app) — no login required.
+
 An interactive comparison of Particle Swarm Optimization (PSO) and Simulated Annealing (SA). The browser runs both algorithms locally, with seeded randomness and equal objective-evaluation budgets.
 
 ## Run locally
