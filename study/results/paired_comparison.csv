@@ -1,0 +1,3 @@
+function,pso_wins,sa_wins,ties
+Sphere,30,0,0
+Rastrigin,30,0,0

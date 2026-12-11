@@ -1,0 +1,14 @@
+{
+  "started_utc": "2026-12-11T17:36:57.231795+00:00",
+  "finished_utc": "2026-12-11T17:36:59.944420+00:00",
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "platform": "macOS-27.2.1-arm64-arm-64bit",
+  "machine": "arm64",
+  "hardware_note": "CPU model and RAM were not exposed to the sandbox.",
+  "timing": "perf_counter_ns; includes search, fitness evaluations, bounds checks and history; excludes imports, shared candidate generation, file writes and charts. Single process; alternating algorithm order.",
+  "checks": "Passed known optimum and non-optimum checks, same-seed replay, bounds/finite checks, exact evaluation count, monotone best-so-far and returned-vector objective checks.",
+  "measured_runs": 120,
+  "total_evaluations": 600000,
+  "script_sha256": "f230dea49d49c25b0dd11645c65b2f728caa96fea9b6976e2e87a22da25a081c"
+}

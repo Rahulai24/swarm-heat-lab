@@ -1,0 +1,29 @@
+{
+  "population": 20,
+  "dimension": 2,
+  "evaluations": 5000,
+  "runs": 30,
+  "bounds": [
+    -5.12,
+    5.12
+  ],
+  "master_seed": 20261211,
+  "success_threshold": 0.001,
+  "pso": {
+    "w": 0.7,
+    "c1": 1.5,
+    "c2": 1.5,
+    "initial_velocity": 0,
+    "velocity_cap": 2.048,
+    "updates": 249
+  },
+  "sa": {
+    "T0": 10.0,
+    "Tend": 0.001,
+    "proposal_sigma": 0.5,
+    "proposals": 4980
+  },
+  "initialization": "Same 20 uniform candidates, counted for both. SA starts at their best; PSO keeps all 20.",
+  "primary_rule": "Lower median final objective on each function; prefer an algorithm only if it wins both, otherwise report a mixed outcome.",
+  "boundary": "Clip candidates; PSO also zeros velocity components hitting a bound."
+}
