@@ -1,0 +1,14 @@
+{
+  "name": "swarm-heat-lab",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "test": "node test-engine.mjs",
+    "build": "node build.mjs"
+  },
+  "dependencies": {
+    "three": "0.183.2",
+    "fflate": "0.8.2"
+  }
+}
